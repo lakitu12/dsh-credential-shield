@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Credential shield">
+  <defs>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f6fed"/>
+      <stop offset="1" stop-color="#173a8a"/>
+    </linearGradient>
+  </defs>
+  <path d="M64 8 110 24v33c0 29-18 51-46 63C36 108 18 86 18 57V24L64 8Z" fill="url(#shield)"/>
+  <path d="M64 18 100 31v26c0 23-14 42-36 52-22-10-36-29-36-52V31l36-13Z" fill="none" stroke="#bfd4ff" stroke-width="3"/>
+  <circle cx="64" cy="54" r="11" fill="#f5f8ff"/>
+  <path d="M60 63h8l2 22h-12l2-22Z" fill="#f5f8ff"/>
+</svg>

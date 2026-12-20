@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Credential shield",
+    "description": "Keeps DSH-managed credentials out of model context: tool results and prompts are redacted, every model request is scrubbed at the provider boundary, and shell commands reference credentials through DSH_CRED_* environment variables.",
+    "detail": "docs/DETAIL.md"
+  }
+}

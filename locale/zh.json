@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "凭据护栏",
+    "description": "DSH 的 API key 等凭据只以工具结果脱敏、模型请求边界脱敏和 shell 环境变量引用的方式工作，不把真实值送进模型上下文。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

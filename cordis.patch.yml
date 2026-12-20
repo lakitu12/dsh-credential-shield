@@ -1,0 +1,6 @@
+# DSH 信任凭据护栏：出站请求脱敏、工具结果/用户消息脱敏，并把凭据只以
+# DSH_CRED_* 环境变量的形式交给 shell 子进程使用；值永远不进入模型上下文。
+- insert:
+    - id: credential-shield
+      name: dsh-credential-shield
+      config: {}
