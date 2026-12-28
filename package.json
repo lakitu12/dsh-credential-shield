@@ -1,6 +1,6 @@
 {
   "name": "dsh-credential-shield",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Keep DSH-managed credentials out of model context while letting tools use them through shell environment references.",
   "type": "module",
   "main": "./index.js",
@@ -35,7 +35,7 @@
   "license": "MIT",
   "engines": {
     "node": ">=20",
-    "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+    "dsh": ">=0.3.0-rc.4"
   },
   "dsh": {
     "bundle": {

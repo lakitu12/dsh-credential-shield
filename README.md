@@ -5,7 +5,7 @@ DSH 插件：防止 DSH 凭据库中的真实值进入模型上下文，同时�
 ## 要求
 
 - Node.js >= 20
-- DSH `>=0.3.0-rc.4 <0.4.0-0`
+- DSH `>=0.3.0-rc.4`
 - profile 挂载 `llm` 服务。`shellEnv`、`systemPrompt`、`tools`、`credentials` 存在时启用对应集成，不存在时自动跳过
 - 没有运行时依赖，没有构建步骤
 
@@ -110,7 +110,7 @@ Shell 输出即使回显了凭据值，工具结果脱敏后也只会留下 `[RE
 - 图片和截图不做 OCR，图片内的凭据无法识别。
 - shell 子进程必须拿到真实值才能签名或设置 secret。模型只看到变量名，但无法阻止一个故意对值做任意变换后再输出的命令；需要更强隔离时应限制可执行命令，或通过 `shell.include`/`shell.exclude` 收窄可用的变量。
 - 远端 exec host 不接收 `DSH_*` 环境变量，这种场景下环境变量引用不可用；请求边界和结果脱敏仍然生效。
-- adapter 包装依赖 `LlmRuntime.adapters` 内部注册表。当前支持范围为 DSH 0.3.x，DSH 主版本升级后需要重新确认。
+- adapter 包装依赖 `LlmRuntime.adapters` 内部注册表。当前支持范围为 DSH 0.3.x；0.4.0-rc.1 已实测可加载，DSH 主版本升级后需要重新确认。
 - credentials records 中字段名不带 secret/token 语义的值可能不在脱敏词表内。
 
 ## 许可证
